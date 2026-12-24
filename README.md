@@ -4,10 +4,17 @@
 
 ## 项目
 
-| 项目 | 是什么 | 在线体验 |
-|---|---|---|
-| **BRTV 2027 校招笔试 · 冲刺导播台** | 北京广播电视台 2027 校园招聘笔试的互动备考站：55 题练习与解析、55 条速记卡、三天冲刺计划、写作模板与资料站。纯前端、零依赖，进度保存在本地浏览器。 | [打开网站](https://liushuaijun0824-wq.github.io/brtv-2027-study/) · [源码](https://github.com/liushuaijun0824-wq/brtv-2027-study) |
-| **Political Communication Lab** | 面向 AI 辅助政治传播研究的浏览器工作台：数据质量审计、描述统计、t 检验/方差分析/卡方/相关/回归、编码信度（Cohen's kappa、Fleiss' kappa）、URL 公开页提取与可复核的实证案例。 | [打开网站](https://liushuaijun0824-wq.github.io/political-communication-lab/) · [源码](https://github.com/liushuaijun0824-wq/political-communication-lab) |
+### BRTV 2027 校招笔试 · 冲刺导播台
+
+北京广播电视台 2027 校园招聘笔试的互动备考站：55 题练习与解析、55 条速记卡、三天冲刺计划、写作模板与资料站。纯前端、零依赖，进度保存在本地浏览器。
+
+[打开网站](https://liushuaijun0824-wq.github.io/brtv-2027-study/) · [源码](https://github.com/liushuaijun0824-wq/brtv-2027-study)
+
+### Political Communication Lab
+
+面向 AI 辅助政治传播研究的浏览器工作台：数据质量审计、描述统计、t 检验/方差分析/卡方/相关/回归、编码信度（Cohen's kappa、Fleiss' kappa）、URL 公开页提取与可复核的实证案例。
+
+[打开网站](https://liushuaijun0824-wq.github.io/political-communication-lab/) · [源码](https://github.com/liushuaijun0824-wq/political-communication-lab)
 
 ## 关注方向
 
